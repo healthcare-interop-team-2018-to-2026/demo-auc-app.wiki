@@ -1,5 +1,11 @@
 # Welcome to the demo-auc-app wiki!
 
+## Codelab
+This repository holds the source code and documentation intended to teach students how to connect a non-SMART AUC guideline consultation app to an EHR, enabling a simple way to satisfy PAMA Imaging requirements.
+
+The codela is hosted here:
+<h3>https://microsoft-healthcare-madison.github.io/demo-auc-app</h3>
+
 If you would like to contribute to the codelab, your ideas and efforts are more than welcome!
 
 ## Reporting Bugs
